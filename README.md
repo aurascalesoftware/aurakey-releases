@@ -15,17 +15,61 @@ Bộ gõ tiếng Việt của [AuraScale](https://www.aurascale.io) cho Mac và 
 
 ## Cài trên Mac
 
-1. Mở `AuraKey.dmg`, bấm đúp vào AuraKey, bấm **Cài đặt**.
-2. Bấm nút AuraKey đưa ra để mở Cài đặt Bàn phím. Ở mục Nguồn đầu vào (Input Sources), bấm **Sửa…** (Edit…).
-3. Bấm **+**, chọn Tiếng Việt (Vietnamese), chọn AuraKey, bấm **Thêm** (Add).
+**1. Mở `AuraKey.dmg`, bấm đúp vào AuraKey.** Nếu macOS hỏi có mở app tải từ Internet không, bấm **Mở** (Open).
 
-Sau khi cài, AuraKey mở phần học cách gõ gồm năm bài ngắn. Mở lại ở menu AuraKey › **Hướng dẫn cách gõ…**
+<img src="images/mac-1.png" width="480" alt="Cửa sổ ổ đĩa AuraKey trong Finder">
+
+**2. Bấm Cài đặt.** Không cần mật khẩu máy. Ở màn hình kế tiếp, bấm **Mở Cài đặt Bàn phím**.
+
+<img src="images/mac-2.png" width="480" alt="Màn hình Cài AuraKey với nút Cài đặt">
+
+**3. Ở mục Nguồn đầu vào (Input Sources), bấm Sửa… (Edit…).** Trong bảng vừa hiện, bấm **+** ở góc dưới bên trái.
+
+<img src="images/mac-3.png" width="480" alt="Mục Input Sources có nút Edit…">
+
+<img src="images/mac-4.png" width="640" alt="Danh sách nguồn đầu vào, dấu + ở góc dưới bên trái">
+
+**4. Gõ `AuraKey` vào ô tìm, bấm dòng AuraKey bên phải, bấm Thêm (Add).** Không thấy AuraKey? Thoát hẳn Cài đặt hệ thống bằng ⌘Q rồi mở lại.
+
+<img src="images/mac-5.png" width="564" alt="Dòng AuraKey được chọn, nút Add màu xanh">
+
+**5. Xong.** AuraKey tự được chọn. Bấm **Học cách gõ** để thử năm bài ngắn; mở lại ở menu AuraKey › **Hướng dẫn cách gõ…**
+
+<img src="images/mac-6.png" width="480" alt="Màn hình AuraKey đã sẵn sàng">
+
+Muốn gỡ: xoá AuraKey khỏi Nguồn đầu vào, rồi xoá AuraKey trong `~/Library/Input Methods`.
 
 ## Cài trên Linux
 
-1. Chạy `sudo apt install ./aurakey_amd64.deb` (máy ARM: `./aurakey_arm64.deb`) trong thư mục vừa tải.
-2. Đăng xuất rồi đăng nhập lại.
-3. Vào Settings › Keyboard › Input Sources, bấm **+**, chọn Vietnamese, chọn AuraKey.
+Ubuntu và Debian dùng IBus. Đã thử với X11, chưa thử với Wayland.
+
+**1. Mở Terminal và cài gói vừa tải.** Máy ARM, như trong ảnh, dùng `aurakey_arm64.deb`. Dòng `N:` ở cuối không phải lỗi. Cài xong, đăng xuất rồi đăng nhập lại.
+
+```
+cd ~/Downloads && sudo apt install ./aurakey_amd64.deb
+```
+
+<img src="images/linux-1.png" width="700" alt="Terminal Ubuntu sau khi cài xong gói aurakey">
+
+**2. Vào Settings › Keyboard.** Ở mục Input Sources, bấm **Add Input Source…**
+
+<img src="images/linux-2.png" width="700" alt="Trang Keyboard, mục Input Sources có nút Add Input Source…">
+
+**3. Bấm Vietnamese, chọn Vietnamese (AuraKey), bấm Add.**
+
+<img src="images/linux-3.png" width="422" alt="Dòng Vietnamese (AuraKey) được chọn">
+
+Không có dòng Vietnamese? Bấm dấu **⋮**, gõ `aurakey`, bấm **Other**, rồi chọn Vietnamese (AuraKey).
+
+<img src="images/linux-3b.png" width="422" alt="Tìm aurakey, thấy Vietnamese (AuraKey) trong nhóm Other">
+
+**4. Bấm chữ `en` ở góc trên bên phải màn hình, chọn Vietnamese (AuraKey)**, hoặc nhấn Super + dấu cách. Rồi gõ.
+
+<img src="images/linux-4.png" width="240" alt="Menu bàn phím có English (US) và Vietnamese (AuraKey)">
+
+<img src="images/linux-5.png" width="700" alt="Trình soạn thảo có câu: tôi push code rồi, đi ăn cơm nhé">
+
+Muốn gỡ: xoá AuraKey khỏi Input Sources, rồi chạy `sudo apt remove aurakey`.
 
 ## Bản mới và dữ liệu
 
