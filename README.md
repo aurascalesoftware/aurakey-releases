@@ -110,6 +110,8 @@ Trên Linux và Android, AuraKey không tự kiểm tra: xem bản mới ở tra
 
 AuraKey theo giấy phép [GPL-3.0](LICENSE). Repo này chỉ chứa bản tải về; mã nguồn của mỗi bản nằm ngay trong [bản phát hành đó](../../releases/latest), file `aurakey-source.tar.gz`.
 
+Giấy phép áp dụng cho mã nguồn, không gồm tên và logo. Tên và logo AuraKey là của AuraScale; nếu bạn phát hành bản sửa đổi, hãy dùng tên và logo khác.
+
 Phần xử lý Telex là của [Vikey](https://github.com/tonyminibot/Vikey) (Tony Dinh), dựa trên [OpenKey](https://github.com/tuyenvm/OpenKey) (Tuyen Mai). Cảm ơn hai tác giả.
 
 ## Báo lỗi
