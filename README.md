@@ -1,6 +1,6 @@
 # AuraKey
 
-Bộ gõ tiếng Việt của [AuraScale](https://www.aurascale.io) cho Mac và Linux: gõ Telex lẫn tiếng Anh trong cùng một dòng, không cần chuyển chế độ. Miễn phí, không thu thập dữ liệu.
+Bộ gõ tiếng Việt của [AuraScale](https://www.aurascale.io) cho Mac, Linux và Android: gõ Telex lẫn tiếng Anh trong cùng một dòng, không cần chuyển chế độ. Miễn phí, không thu thập dữ liệu.
 
 | Bạn gõ | Hiện ra |
 |---|---|
@@ -12,6 +12,7 @@ Bộ gõ tiếng Việt của [AuraScale](https://www.aurascale.io) cho Mac và 
 
 - **Mac** (macOS 14 trở lên, chip Apple và Intel): [AuraKey.dmg](../../releases/latest/download/AuraKey.dmg)
 - **Ubuntu 22.04, Debian 12 trở lên**: [máy Intel/AMD](../../releases/latest/download/aurakey_amd64.deb), [máy ARM](../../releases/latest/download/aurakey_arm64.deb)
+- **Android 8 trở lên**: [AuraKey.apk](../../releases/latest/download/AuraKey.apk)
 
 ## Cài trên Mac
 
@@ -71,11 +72,39 @@ Không có dòng Vietnamese? Bấm dấu **⋮**, gõ `aurakey`, bấm **Other**
 
 Muốn gỡ: xoá AuraKey khỏi Input Sources, rồi chạy `sudo apt remove aurakey`.
 
+## Cài trên Android
+
+Android 8 trở lên. Đã thử trên Pixel 8 và OPPO Find X9, chưa thử trên máy tính bảng.
+
+**1. Tải và cài AuraKey.apk.** Mở file vừa tải rồi bấm Cài đặt (Install). Nếu Android chặn, bấm Cài đặt trong thông báo đó, bật Cho phép từ nguồn này (Allow from this source), rồi quay lại.
+
+<img src="images/android-1.png" width="320" alt="Trang Install unknown apps của Chrome, có công tắc Allow from this source">
+
+**2. Mở AuraKey, bấm Mở cài đặt bàn phím.**
+
+<img src="images/android-2.png" width="320" alt="Màn hình AuraKey, Bước 1: bật AuraKey, nút Mở cài đặt bàn phím">
+
+**3. Bật AuraKey.** Gạt công tắc ở dòng AuraKey, rồi bấm OK ở các hộp hiện ra. Android hỏi câu này với mọi bàn phím cài thêm; AuraKey không xin quyền Internet nên không gửi được gì đi.
+
+<img src="images/android-3.png" width="320" alt="Danh sách bàn phím, dòng AuraKey có công tắc đang tắt">
+
+<img src="images/android-3b.png" width="320" alt="Hộp Attention của Android với nút Cancel và OK">
+
+**4. Quay lại AuraKey, bấm Chọn bàn phím.** Bấm dòng Vietnamese ngay dưới chữ AuraKey. Android cũ hơn có thể trình bày khác: cứ chọn dòng có chữ AuraKey.
+
+<img src="images/android-4.png" width="320" alt="Hộp chọn bàn phím, dưới chữ AuraKey có dòng Vietnamese">
+
+**5. Gõ được ngay.** Thử trong ô Gõ thử. Hàng phía trên bàn phím gợi ý từ có dấu; bấm vào từ nào thì từ đó được dùng.
+
+<img src="images/android-5.png" width="320" alt="Ô Gõ thử có câu: Tôi push code rồi, đi ăn cơm nhé, bàn phím AuraKey gợi ý trường, trưởng, trương">
+
+Muốn gỡ: gỡ app AuraKey như mọi app khác, điện thoại tự về bàn phím cũ.
+
 ## Bản mới và dữ liệu
 
 Trên Mac, mỗi ngày một lần AuraKey hỏi GitHub số của bản mới nhất. Nó không gửi gì về bạn hay chữ bạn gõ. Khi có bản mới, menu AuraKey hiện dòng để tải về; mở file vừa tải là cập nhật. Tắt ở menu AuraKey › **Báo khi có bản mới**.
 
-Trên Linux, AuraKey không tự kiểm tra: xem bản mới ở trang này.
+Trên Linux và Android, AuraKey không tự kiểm tra: xem bản mới ở trang này. Trên Android, app không xin quyền Internet; cài file mới đè lên bản cũ, danh sách từ của bạn còn nguyên.
 
 ## Mã nguồn và giấy phép
 
