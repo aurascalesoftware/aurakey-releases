@@ -19,11 +19,19 @@ Bộ gõ tiếng Việt của [AuraScale](https://www.aurascale.io) cho Mac và 
 2. Bấm nút AuraKey đưa ra để mở Cài đặt Bàn phím. Ở mục Nguồn đầu vào (Input Sources), bấm **Sửa…** (Edit…).
 3. Bấm **+**, chọn Tiếng Việt (Vietnamese), chọn AuraKey, bấm **Thêm** (Add).
 
+Sau khi cài, AuraKey mở phần học cách gõ gồm năm bài ngắn. Mở lại ở menu AuraKey › **Hướng dẫn cách gõ…**
+
 ## Cài trên Linux
 
 1. Chạy `sudo apt install ./aurakey_amd64.deb` (máy ARM: `./aurakey_arm64.deb`) trong thư mục vừa tải.
 2. Đăng xuất rồi đăng nhập lại.
 3. Vào Settings › Keyboard › Input Sources, bấm **+**, chọn Vietnamese, chọn AuraKey.
+
+## Bản mới và dữ liệu
+
+Trên Mac, mỗi ngày một lần AuraKey hỏi GitHub số của bản mới nhất. Nó không gửi gì về bạn hay chữ bạn gõ. Khi có bản mới, menu AuraKey hiện dòng để tải về; mở file vừa tải là cập nhật. Tắt ở menu AuraKey › **Báo khi có bản mới**.
+
+Trên Linux, AuraKey không tự kiểm tra: xem bản mới ở trang này.
 
 ## Mã nguồn và giấy phép
 
