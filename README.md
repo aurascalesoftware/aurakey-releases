@@ -112,7 +112,7 @@ AuraKey theo giấy phép [GPL-3.0](LICENSE). Repo này chỉ chứa bản tải
 
 Giấy phép áp dụng cho mã nguồn, không gồm tên và logo. Tên và logo AuraKey là của AuraScale; nếu bạn phát hành bản sửa đổi, hãy dùng tên và logo khác.
 
-AuraKey phát triển từ [OpenKey](https://github.com/tuyenvm/OpenKey). Bản quyền: Tuyen Mai (OpenKey), Tony Dinh, AuraScale.
+AuraKey phát triển từ [OpenKey](https://github.com/tuyenvm/OpenKey) và mã nguồn mở khác. Tác giả và bản quyền từng phần ghi trong mã nguồn của mỗi bản.
 
 ## Báo lỗi
 
